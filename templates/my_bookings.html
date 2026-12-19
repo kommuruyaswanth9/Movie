@@ -103,7 +103,7 @@
           </div>
 
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-            <a href="{{ url_for('booking_confirmation', booking_id=b.booking_id) }}" class="btn btn-secondary btn-sm">
+            <a href="{{ url_for('booking_confirmation', booking_id=b.booking_id) }}" class="btn btn-primary btn-sm">
               View M-Ticket
             </a>
             {% if b.status == 'CONFIRMED' %}
