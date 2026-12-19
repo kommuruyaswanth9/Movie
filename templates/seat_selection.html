@@ -18,7 +18,7 @@
     flex-wrap: wrap;
   }
   .show-header h1 { margin: 0; font-size: 1.2rem; }
-  .show-sub { font-size: 0.85rem; color: var(--bms-muted); margin-top: 2px; }
+  .show-sub { font-size: 0.85rem; color: #000000; margin-top: 2px; }
 
   .sync-pill {
     display: inline-flex;
@@ -334,8 +334,9 @@
     gap: 16px;
     flex-wrap: wrap;
   }
+  .selected-summary{ color: #000000 !important; }
   .selected-summary strong { font-size: 1.05rem; }
-  .price-breakdown { font-size: 0.83rem; color: var(--bms-muted); }
+  .price-breakdown { font-size: 0.83rem; color: #000000 !important; }
 
   .toast-alert {
     position: fixed;
@@ -364,7 +365,7 @@
 <section class="show-header">
   <div class="show-header-inner">
     <div>
-      <h1>{{ show.movie_title }} <span style="color:var(--bms-muted);font-weight:500;">({{ show.show_format }})</span></h1>
+      <h1>{{ show.movie_title }} <span style="color: #000000 !important ;font-weight:500;">({{ show.show_format }})</span></h1>
       <div class="show-sub">
         {{ show.theater_name }} ({{ show.locality }}, {{ show.city|default("Hyderabad") }}) &bull; {{ show.screen_name }} &bull;
         <strong>{{ show.show_date }} at {{ show.show_time }}</strong>
@@ -375,7 +376,7 @@
         <span class="pulse-dot"></span>
         Real-Time Sync: <span id="sync-time">Live</span>
       </span>
-      <button type="button" id="manual-sync-btn" class="btn btn-secondary btn-sm">Refresh Seats</button>
+      <button type="button" id="manual-sync-btn" class="btn btn-primary btn-sm">Refresh Seats</button>
     </div>
   </div>
 </section>
